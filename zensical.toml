@@ -1,22 +1,22 @@
+[project]
 site_name = "Numbers and Reality"
 site_url = "https://www.numbersandreality.com"
 extra_css = [ "main.css" ]
 
-
-[theme]
+[project.theme]
 font = false
 features = [ "navigation.tabs"]
-[[theme.palette]]
-scheme = "default"
 
+[[project.theme.palette]]
+scheme = "default"
 [theme.palette.toggle]
 icon = "material/brightness-5"
 name = "Switch to dark mode"
 
-[[theme.palette]]
+[[project.theme.palette]]
 scheme = "slate"
 
-[theme.palette.toggle]
+[project.theme.palette.toggle]
 icon = "material/brightness-3"
 name = "Switch to light mode"
 
