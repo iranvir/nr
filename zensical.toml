@@ -1,0 +1,82 @@
+site_name = "Numbers and Reality"
+site_url = "https://www.numbersandreality.com"
+plugins = [ "search", "section-index" ]
+markdown_extensions = [
+  "attr_list",
+  "md_in_html",
+  { toc = { baselevel = 1, permalink = "#" } },
+  { "pymdownx.arithmatex" = { generic = true } },
+  { "pymdownx.tabbed" = { slugify = { kwds = { case = "lower" } } } },
+  "pymdownx.superfences"
+]
+extra_css = [ "main.css" ]
+extra_javascript = [
+  "https://polyfill.io/v3/polyfill.min.js?features=es6",
+  "https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"
+]
+
+[theme]
+name = "material"
+features = [
+  "navigation.expand",
+  "navigation.instant",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.tracking",
+  "navigation.footer"
+]
+
+  [[theme.palette]]
+  scheme = "default"
+
+    [theme.palette.toggle]
+    icon = "material/brightness-5"
+    name = "Switch to dark mode"
+
+  [[theme.palette]]
+  scheme = "slate"
+
+    [theme.palette.toggle]
+    icon = "material/brightness-3"
+    name = "Switch to light mode"
+
+  [theme.font]
+  text = "Merriweather"
+  code = "Fira Mono"
+
+[[extra.social]]
+icon = "fontawesome/brands/linkedin"
+link = "https://www.linkedin.com/in/iranvir/"
+
+[[extra.social]]
+icon = "fontawesome/brands/youtube"
+link = "https://www.youtube.com/channel/UCKqk0PA_H85Ie8OgikAAdKA"
+
+[[extra.social]]
+icon = "fontawesome/brands/x-twitter"
+link = "https://x.com/numbersreality"
+
+[[extra.social]]
+icon = "fontawesome/brands/github"
+link = "https://github.com/iranvir"
+
+[[nav]]
+Home = "index.md"
+
+[[nav]]
+About = "about.md"
+
+[[nav]]
+[[nav.Physics]]
+"Physics Home" = [ "physics/index.md" ]
+
+[[nav]]
+[[nav.Mathematics]]
+"Mathematics Home" = [ "mathematics/index.md" ]
+
+[[nav]]
+[[nav.Computers]]
+"Computers Home" = [
+  "computers/index.md",
+  { QEMU = [ "computers/qemu/index.md" ] }
+]
