@@ -4,6 +4,7 @@ extra_css = [ "main.css" ]
 
 
 [theme]
+font = false
 features = [ "navigation.tabs"]
 [[theme.palette]]
 scheme = "default"
