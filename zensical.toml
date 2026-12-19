@@ -4,9 +4,20 @@ extra_css = [ "main.css" ]
 
 
 [theme]
-features = [
-  "navigation.tabs"
-]
+features = [ "navigation.tabs"]
+[[theme.palette]]
+scheme = "default"
+
+[theme.palette.toggle]
+icon = "material/brightness-5"
+name = "Switch to dark mode"
+
+[[theme.palette]]
+scheme = "slate"
+
+[theme.palette.toggle]
+icon = "material/brightness-3"
+name = "Switch to light mode"
 
 [[extra.social]]
 icon = "fontawesome/brands/linkedin"
